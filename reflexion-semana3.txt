@@ -1,0 +1,5 @@
+llevar un registro de cambion con git es clave porque funciona como el historial del proyecto.
+esta herramienta permite guardar cada avance importante y saber exactamente que se modifico.
+si el codigo llega a fallar por un error, se puede regresar a una version guardada anterior.
+esto evita perder dias enteros de trabajo y permite arreglar los problemas con rapidez, tambien permite ver
+quien hizo cada cambio y cuando lo hizo de esta manera mantiene a todo el equipo en orden.

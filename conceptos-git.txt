@@ -1,0 +1,11 @@
+repositorio:
+es la carpeta virtual donde se guarda todo tu proyecto. sirve para almacenar no solo los archivos de codigo, sino
+tambien todo el historial de cambios que se han hecho desde el inicio.
+
+commit:
+es un putno de guardado de tus archivos en un momento especifico. sirve para registrar tus avances de forma segura
+y poder regresar a ese estado exacto si algo falla despues.
+
+push:
+es el comando que se usa para subir y enviar los cambios guardados en tu computadora hacia internet. esto permite
+que tus archivos actualizados queden guardados en la nube y tus compañeros de equipo puedan verlos
